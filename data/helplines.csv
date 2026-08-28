@@ -1,0 +1,24 @@
+# Emergency contacts shown to the public.
+#
+# READ THIS BEFORE THE SYSTEM IS USED BY ANYONE REAL.
+#
+# Every row below is seeded as verified=false. A wrong number in a flood warning
+# is worse than no number at all: someone dials it while water is rising and
+# gets nothing. Nobody on this project has phoned these to confirm them, and
+# short codes change.
+#
+# To verify a row: phone it, or confirm it against the authority's own current
+# published material, then set verified=true and put where you checked in
+# `source`. The dashboard shows unverified numbers with a visible warning and
+# the agent is instructed to repeat that warning out loud.
+#
+# scope: national | district | river  — river rows are shown to people on that
+# river specifically, and `applies_to` names it.
+#
+name,number,organisation,scope,applies_to,verified,source,note
+Nepal Police,100,Nepal Police,national,,false,,General emergency police line
+Fire Brigade,101,Fire Service,national,,false,,
+Ambulance,102,Ambulance Service,national,,false,,
+Traffic Police,103,Nepal Traffic Police,national,,false,,Road closures and blocked evacuation routes
+National Emergency Operation Centre,1149,NDRRMA,national,,false,,Disaster reporting and coordination hotline
+Nepal Red Cross Society,1130,Nepal Red Cross Society,national,,false,,

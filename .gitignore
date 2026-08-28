@@ -1,0 +1,22 @@
+.rocketride/
+
+# Secrets. .env holds live database credentials — including ClickHouse Cloud —
+# and must never be committed. .env.example carries the shape without values.
+.env
+.env.local
+
+# Build output and dependencies
+backend/.venv/
+__pycache__/
+*.pyc
+web/node_modules/
+web/dist/
+
+# Screenshots taken during development
+shot.png
+narrow.png
+light.png
+
+# LibreChat itself — a third-party application we run alongside this project,
+# not part of it. Our configuration for it lives in librechat/ and IS tracked.
+librechat-app/
