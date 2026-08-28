@@ -302,7 +302,7 @@ export default function App() {
             <header>
               <h3>Gauge network</h3>
               <span className="eyebrow">
-                {tilesFailed ? "offline · schematic" : "OpenStreetMap · live"}
+                {tilesFailed ? "offline · schematic" : "satellite · live"}
               </span>
             </header>
             {tilesFailed ? (

@@ -450,7 +450,7 @@ button {
   overflow: hidden;
 }
 
-.map-wrap svg {
+.map-wrap > svg {
   display: block;
   width: 100%;
   height: auto;
